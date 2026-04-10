@@ -9,7 +9,6 @@ import org.emoflon.ibex.gt.api.GraphTransformationMatch;
 import gt.IncrementalPatternMatcher;
 import gt.PatternMatchingConfig;
 import gt.PatternMatchingDelta;
-import gt.emoflon.apps.EmoflonGtDemoclesApp;
 import gt.emoflon.apps.EmoflonGtHiPEApp;
 import model.Element;
 import model.Root;
@@ -66,9 +65,6 @@ public class EmoflonGt implements IncrementalPatternMatcher {
 		switch (PatternMatchingConfig.pm) {
 		case HIPE:
 			emoflonPatternMatcherApp = new EmoflonGtHiPEApp(root);
-			break;
-		case DEMOCLES:
-			emoflonPatternMatcherApp = new EmoflonGtDemoclesApp(root);
 			break;
 		default:
 			throw new UnsupportedOperationException();
